@@ -1,0 +1,17 @@
+Order_ID,Date,Region,Category,Product,Units_Sold,Unit_Price,Total_Sales
+ORD001,2026-11-01,North,Electronics,Mouse,4,799.0,3196.0
+ORD002,2026-11-02,South,Home,Bottle,6,549.0,3294.0
+ORD003,2026-11-03,East,Stationery,Notebook,15,120.0,1800.0
+ORD004,2026-11-04,West,Electronics,Keyboard,5,1199.0,5995.0
+ORD005,2026-11-05,North,Books,Python Book,3,849.0,2547.0
+ORD006,2026-11-06,South,Electronics,Desk Lamp,5,899.0,4495.0
+ORD007,2026-11-07,East,Home,Mug,9,299.0,2691.0
+ORD008,2026-11-08,West,Books,Data Book,2,999.0,1998.0
+ORD009,2026-11-09,North,Stationery,Pen Set,12,180.0,2160.0
+ORD010,2026-11-10,South,Electronics,Headset,4,1599.0,6396.0
+ORD011,2026-11-11,East,Home,Storage Box,5,450.0,2250.0
+ORD012,2026-11-12,West,Stationery,Marker Pack,8,849.0,6792.0
+ORD013,2026-11-13,North,Electronics,Webcam,3,1899.0,5697.0
+ORD014,2026-11-14,South,Books,AI Book,5,1099.0,5495.0
+ORD015,2026-11-15,East,Stationery,Folder,11,150.0,1650.0
+ORD016,2026-11-16,West,Home,Chair,2,3499.0,6998.0

@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<student_etl threshold="60.0">
+  <summary>
+    <overall>
+      <mean>75.67</mean>
+      <min>49.0</min>
+      <max>95.0</max>
+      <count>12</count>
+    </overall>
+    <branches>
+      <branch name="CE">
+        <mean>58.0</mean>
+        <min>49.0</min>
+        <max>67.0</max>
+        <count>2</count>
+      </branch>
+      <branch name="CSE">
+        <mean>90.0</mean>
+        <min>86.0</min>
+        <max>95.0</max>
+        <count>4</count>
+      </branch>
+      <branch name="ECE">
+        <mean>79.33</mean>
+        <min>76.0</min>
+        <max>83.0</max>
+        <count>3</count>
+      </branch>
+      <branch name="ME">
+        <mean>64.67</mean>
+        <min>58.0</min>
+        <max>72.0</max>
+        <count>3</count>
+      </branch>
+    </branches>
+  </summary>
+  <cleaned_records>
+    <student>
+      <id>S001</id>
+      <name>Aarav Sharma</name>
+      <branch>CSE</branch>
+      <score>88.0</score>
+      <status>Pass</status>
+    </student>
+    <student>
+      <id>S002</id>
+      <name>Diya Gupta</name>
+      <branch>ECE</branch>
+      <score>76.0</score>
+      <status>Pass</status>
+    </student>
+    <student>
+      <id>S004</id>
+      <name>Isha Patel</name>
+      <branch>CSE</branch>
+      <score>91.0</score>
+      <status>Pass</status>
+    </student>
+    <student>
+      <id>S005</id>
+      <name>Rohan Verma</name>
+      <branch>CE</branch>
+      <score>67.0</score>
+      <status>Pass</status>
+    </student>
+    <student>
+      <id>S006</id>
+      <name>Ananya Das</name>
+      <branch>ECE</branch>
+      <score>83.0</score>
+      <status>Pass</status>
+    </student>
+    <student>
+      <id>S007</id>
+      <name>Vivaan Khan</name>
+      <branch>ME</branch>
+      <score>72.0</score>
+      <status>Pass</status>
+    </student>
+    <student>
+      <id>S008</id>
+      <name>Meera Joshi</name>
+      <branch>CSE</branch>
+      <score>95.0</score>
+      <status>Pass</status>
+    </student>
+    <student>
+      <id>S010</id>
+      <name>Sana Iyer</name>
+      <branch>ECE</branch>
+      <score>79.0</score>
+      <status>Pass</status>
+    </student>
+    <student>
+      <id>S011</id>
+      <name>Yash Malhotra</name>
+      <branch>ME</branch>
+      <score>64.0</score>
+      <status>Pass</status>
+    </student>
+    <student>
+      <id>S012</id>
+      <name>Naina Kapoor</name>
+      <branch>CSE</branch>
+      <score>86.0</score>
+      <status>Pass</status>
+    </student>
+  </cleaned_records>
+</student_etl>

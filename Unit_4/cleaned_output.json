@@ -1,0 +1,109 @@
+{
+  "threshold": 60.0,
+  "statistics": {
+    "overall": {
+      "mean": 75.67,
+      "min": 49.0,
+      "max": 95.0,
+      "count": 12
+    },
+    "by_branch": {
+      "CE": {
+        "mean": 58.0,
+        "min": 49.0,
+        "max": 67.0,
+        "count": 2
+      },
+      "CSE": {
+        "mean": 90.0,
+        "min": 86.0,
+        "max": 95.0,
+        "count": 4
+      },
+      "ECE": {
+        "mean": 79.33,
+        "min": 76.0,
+        "max": 83.0,
+        "count": 3
+      },
+      "ME": {
+        "mean": 64.67,
+        "min": 58.0,
+        "max": 72.0,
+        "count": 3
+      }
+    }
+  },
+  "cleaned_records": [
+    {
+      "ID": "S001",
+      "Name": "Aarav Sharma",
+      "Branch": "CSE",
+      "Score": 88.0,
+      "Status": "Pass"
+    },
+    {
+      "ID": "S002",
+      "Name": "Diya Gupta",
+      "Branch": "ECE",
+      "Score": 76.0,
+      "Status": "Pass"
+    },
+    {
+      "ID": "S004",
+      "Name": "Isha Patel",
+      "Branch": "CSE",
+      "Score": 91.0,
+      "Status": "Pass"
+    },
+    {
+      "ID": "S005",
+      "Name": "Rohan Verma",
+      "Branch": "CE",
+      "Score": 67.0,
+      "Status": "Pass"
+    },
+    {
+      "ID": "S006",
+      "Name": "Ananya Das",
+      "Branch": "ECE",
+      "Score": 83.0,
+      "Status": "Pass"
+    },
+    {
+      "ID": "S007",
+      "Name": "Vivaan Khan",
+      "Branch": "ME",
+      "Score": 72.0,
+      "Status": "Pass"
+    },
+    {
+      "ID": "S008",
+      "Name": "Meera Joshi",
+      "Branch": "CSE",
+      "Score": 95.0,
+      "Status": "Pass"
+    },
+    {
+      "ID": "S010",
+      "Name": "Sana Iyer",
+      "Branch": "ECE",
+      "Score": 79.0,
+      "Status": "Pass"
+    },
+    {
+      "ID": "S011",
+      "Name": "Yash Malhotra",
+      "Branch": "ME",
+      "Score": 64.0,
+      "Status": "Pass"
+    },
+    {
+      "ID": "S012",
+      "Name": "Naina Kapoor",
+      "Branch": "CSE",
+      "Score": 86.0,
+      "Status": "Pass"
+    }
+  ]
+}
